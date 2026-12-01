@@ -71,6 +71,12 @@ brew install --cask vulcanshen/tap/ciscrux
 
 問題與建議請到 [Issues](../../issues) 回報，並附上版本號，版本號寫在選項視窗的左下角。原始碼不公開。
 
+## 支持 Ciscrux
+
+Ciscrux 免費、沒有廣告。如果你喜歡它，可以[到 Ko-fi 請我喝杯咖啡](https://ko-fi.com/vulcanshen)。
+
+<a href="https://ko-fi.com/vulcanshen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kofi-beige.png"><img src="images/kofi-dark.png" alt="到 Ko-fi 支持我" width="200"></picture></a>
+
 ## 貢獻者
 
 <a href="https://github.com/vulcanshen"><img src="https://github.com/vulcanshen.png" width="48" alt="Vulcan Shen"></a>

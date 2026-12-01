@@ -69,6 +69,12 @@ Update with `brew upgrade --cask ciscrux`. Uninstall with `brew uninstall --cask
 
 Report problems and ideas in [Issues](../../issues), and include the version number shown at the bottom of the Options window. The source code is not public.
 
+## Support Ciscrux
+
+Ciscrux is free, with no ads. If you enjoy it, you can [buy me a coffee on Ko-fi](https://ko-fi.com/vulcanshen).
+
+<a href="https://ko-fi.com/vulcanshen"><picture><source media="(prefers-color-scheme: dark)" srcset="images/kofi-beige.png"><img src="images/kofi-dark.png" alt="Support me on Ko-fi" width="200"></picture></a>
+
 ## Contributors
 
 <a href="https://github.com/vulcanshen"><img src="https://github.com/vulcanshen.png" width="48" alt="Vulcan Shen"></a>
